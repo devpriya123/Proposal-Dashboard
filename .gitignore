@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data.csv
+.env
+tata_buprg_dashboard/.streamlit/secrets.toml
+
